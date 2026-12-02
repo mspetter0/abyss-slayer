@@ -1,0 +1,78 @@
+{
+ "sprites": {
+  "slayer_base": {
+   "w": 108,
+   "h": 160,
+   "footFrac": 0.9717
+  },
+  "slayer_awakened": {
+   "w": 197,
+   "h": 178,
+   "footFrac": 0.9712
+  },
+  "ranger_base": {
+   "w": 143,
+   "h": 160,
+   "footFrac": 0.9711
+  },
+  "ranger_awakened": {
+   "w": 177,
+   "h": 178,
+   "footFrac": 0.9404
+  },
+  "necro_base": {
+   "w": 118,
+   "h": 160,
+   "footFrac": 0.9668
+  },
+  "necro_awakened": {
+   "w": 151,
+   "h": 178,
+   "footFrac": 0.9719
+  },
+  "goblin": {
+   "w": 98,
+   "h": 104,
+   "footFrac": 0.9068
+  },
+  "skeleton": {
+   "w": 80,
+   "h": 130,
+   "footFrac": 0.9437
+  },
+  "shadow_demon": {
+   "w": 79,
+   "h": 152,
+   "footFrac": 0.972
+  },
+  "hound": {
+   "w": 134,
+   "h": 100,
+   "footFrac": 0.9723
+  },
+  "boss_tyrant": {
+   "w": 215,
+   "h": 214,
+   "footFrac": 0.9576
+  },
+  "boss_bishop": {
+   "w": 145,
+   "h": 210,
+   "footFrac": 0.9713
+  }
+ },
+ "bg": {
+  "bg_gate": {
+   "w": 960,
+   "h": 880
+  },
+  "bg_cathedral": {
+   "w": 960,
+   "h": 880
+  },
+  "bg_throne": {
+   "w": 960,
+   "h": 880
+  }
+ }
+}
